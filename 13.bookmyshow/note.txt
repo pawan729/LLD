@@ -1,1 +1,1 @@
-controller can be made for those which are not tightly coupled to anythings , like screen is tightly coupled to theater
+controller can be made for those which are not tightly coupled to anythings , like screen is tightly coupled to theater 
